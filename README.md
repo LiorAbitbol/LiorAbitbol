@@ -7,6 +7,10 @@ developer experience, and AI infrastructure.
 I design and build reliable, maintainable software systems with an emphasis
 on automation, API design, distributed systems, and engineering simplicity.
 
+Founder and developer of [Abitbol Labs](https://github.com/abitbol-labs),
+an independent software engineering lab focused on backend systems,
+platform engineering, and AI infrastructure.
+
 ## Engineering Focus
 
 - Backend engineering and API development

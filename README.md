@@ -26,17 +26,17 @@ platform engineering, and AI infrastructure.
 Independent software engineering lab exploring practical applications
 and modern engineering patterns.
 
-- **Ticket Desk** — API-first approval workflow service demonstrating
+- **[Ticket Desk](https://github.com/abitbol-labs/ticket-desk)** — API-first approval workflow service demonstrating
   transactional persistence, concurrency-safe state management,
   automated testing, and cloud-native deployment.
 
-- **Policy Mesh** — Policy-driven AI inference gateway providing
+- **[Policy Mesh](https://github.com/abitbol-labs/policy-mesh)** — Policy-driven AI inference gateway providing
   deterministic LLM routing, governance, auditing, and observability.
 
-- **StackLayer** — Reproducible platform engineering lab exploring
+- **[StackLayer](https://github.com/abitbol-labs/stacklayer)** — Reproducible platform engineering lab exploring
   Kubernetes, GitOps, CI/CD, and observability.
 
-- **Terraform Module Strategy** — Reference architecture for scalable
+- **[Terraform Module Strategy](https://github.com/abitbol-labs/terraform-modules-strategy)** — Reference architecture for scalable
   and maintainable Terraform module design.
 
 ### [Linktuate](https://linktuate.com)
